@@ -1,0 +1,201 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html{
+
+}
+
+body{
+
+}
+
+header{
+    background: green;
+    height: 250px;
+    position: sticky;
+    z-index: 1000;
+    /* top : 0; */
+    width: 100%;
+}
+
+header #tete .haut{
+    padding: 0.5rem;
+    background: rgba(51, 51, 241, 0.941);
+    display: flex;
+    justify-content: space-between;
+}
+
+header #tete .haut .en-tete img{
+    border-radius: 5px;
+    z-index: 100;
+}
+
+header #tete .haut .en-tete img:hover{
+    transition: 0.3s;
+    box-shadow: 2px 3px 8px 5px black;
+}
+
+/* Header corps */
+header #tete .corps{
+    padding: 1rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+header #tete .corps .gauche h2{  
+    color: white;
+    text-transform: uppercase;
+    margin-top: 0.8rem;
+}
+
+header #tete .corps .gauche p{  
+    color: rgb(243, 243, 247);
+    text-transform: uppercase;
+    margin-top: 0.3rem;
+}
+
+header #tete .corps img{
+    box-shadow: -3px 20px 100px 50px white;
+    background-color: none;
+    align-items: center;
+    margin-top: 0.3rem;    
+}
+/* -----END------ */
+
+/* Header NAV */
+header #navigation{
+    background: white;
+    width: 70%;
+    border-radius: 10px;
+    padding: 0.3rem;
+    box-shadow: 0px 2px 20px 10px black;
+    margin-top: 5px;
+    margin-left: 5%;  
+    text-align: center;
+    position: absolute;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav a{
+    text-decoration: 0;
+    color: black;
+    margin: 0 auto;   
+    margin-left: 25px;
+    text-align: center;
+}
+
+header nav a:hover{
+    transition: 0.3s;
+    box-shadow: 2px 3px 8px 5px black;
+    background-color: rgba(0, 0, 0, 0.779);
+    color: white;
+    font-size: 1.1rem;
+}
+/* ------END------- */
+
+
+main{
+    margin-top: 3rem;   
+}
+
+/* BIENVENU */
+#bienvenu{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    width: 90%;
+    padding: 1rem auto;
+    margin: 5px auto;
+    margin-bottom: 1rem;
+}
+
+#bienvenu h2{
+    color: blue;
+}
+
+/* DOMAINES */
+#dom{
+    margin-top: 10px;
+    background: rgba(51, 51, 241, 0.941);
+    text-align: center;  
+    width: 100%; 
+}
+
+#dom .domaine{
+    padding-top: 1rem;
+    padding-bottom: 1rem; 
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+#dom .domaine ol{
+    padding: 1rem;  
+}
+/* ------END------- */
+
+
+
+/* FOOTER */
+#Adresses{
+    padding: 1rem;
+    margin-bottom: 0;
+    background-color: dimgray;
+    width: 100%;
+}
+
+#Adresses h3{
+    text-align: center;
+}
+
+.flexbox{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.flexbox .adresse{
+    text-align: center;
+    background: rgba(255, 255, 255, 0.144);
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 10px;
+}
+
+.flexbox .phone{
+    text-align: center;
+    background: rgba(255, 255, 255, 0.144);
+    padding-top: 0;
+    padding-bottom: 2.8rem;
+    padding-left: 2.8rem;
+    padding-right: 2.8rem;  
+    border-radius: 10px;
+}
+
+.flexbox .mail{
+    text-align: center;
+    padding-top: 0;
+    background: rgba(255, 255, 255, 0.144);
+    padding-bottom: 2.8rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 10px;
+}
+
+.flexbox .ouvert{
+    text-align: center;
+    background: rgba(255, 255, 255, 0.144);
+    padding-bottom: 2.8rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 10px;
+}
+/* ------END------- */

@@ -1,0 +1,243 @@
+
+#detail{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    width: 90%;
+    padding: 1rem auto;
+    margin: 5px auto;
+    margin-bottom: 1rem;
+}
+
+#detail h3{
+    color: blue;
+}
+
+#detail h2{
+    color: blue;
+}
+
+/* ---MISSION -----*/
+#detail .mission{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#detail .mission .gauche {
+    width: 45%;
+}
+
+#detail .mission .droite {
+    width: 55%;
+}
+
+#detail .mission .gauche img{
+    width: 250px;
+}
+
+#detail .mission .droite p{
+    
+}
+
+/* ----VALEURS----- */
+.flexbox{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+    
+}
+
+.flexbox .val1 {
+    text-align: center;
+    background: gray;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+    width: 25%;
+    border-radius: 20px;
+}
+
+.flexbox .val2 {
+    text-align: center;
+    background: gray;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+    width: 25%;
+    border-radius: 20px;
+}
+
+.flexbox .val3 {
+    text-align: center;
+    background: gray;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 2rem;
+    width: 25%;
+    border-radius: 20px;
+}
+
+
+/* ---OBJECTIFS---- */
+#detail .objectif .objnum{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+    gap: 1rem;
+}
+
+/* -------PARTENAIRE-------- */
+#detail .partenaire{
+    margin-top: 10px;
+}
+
+#detail .partenaire .image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* -----------725px------------ */
+@media screen and (max-width : 725px) {
+    
+    #detail .mission{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    #detail .mission .gauche {
+    width: 40%;
+    }
+
+    #detail .mission .droite {
+    width: 65%;
+    }
+
+    #detail .mission .gauche img{
+    width: 220px;
+    }
+}
+
+/* -----------680px------------ */
+@media screen and (max-width : 680px) {
+    
+    #detail .mission{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    #detail .mission .gauche {
+    width: 35%;
+    }
+
+    #detail .mission .droite {
+    width: 65%;
+    }
+
+    #detail .mission .gauche img{
+    width: 200px;
+    }
+}
+
+/* -----------667px------------ */
+@media screen and (max-width : 667px) {
+    
+    #detail .assistance h2{
+    color: blue;
+    font-size: 1.2rem;
+    }
+
+    #detail .mission{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+    }
+
+    #detail .mission .gauche {
+    width: 100%;
+    }
+
+    #detail .mission .droite {
+    width: 100%;
+    }
+
+    #detail .mission .gauche img{
+    width: 230px;
+    }
+
+    /* ------VALEURS------ */
+    #detail .flexbox{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .flexbox .val1{
+        width: 75%;
+    }
+
+    .flexbox .val2{
+        width: 75%;
+    }
+
+    .flexbox .val3{
+        width: 75%;
+    }
+
+}
+
+/* -----------459px------------ */
+@media screen and (max-width : 459px) {
+
+    #detail .mission .gauche img{
+    width: 210px;
+    }
+
+}
+
+/* -----------300px------------ */
+@media screen and (max-width : 300px) {
+
+    #detail .mission .gauche img{
+    width: 190px;
+    }
+
+}
+
+/* -----------431px------------ */
+@media screen and (max-width : 431px) {
+    
+    #detail .objectif .objnum{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+
+}
+
+/* -----------400px---------- */
+@media screen and (max-width : 400px) {
+
+    #detail .partenaire .image img{
+        width: 150px;
+        height: 120px;
+    }
+    
+}
+
+/* --------250px----------- */
+@media screen and (max-width : 250px) {
+
+    #detail .mission .gauche img{
+    width: 150px;
+    }
+}
+

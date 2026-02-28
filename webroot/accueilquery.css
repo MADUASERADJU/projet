@@ -1,0 +1,662 @@
+
+@media screen and (max-width : 986px) {
+
+    #Adresses .flexbox{
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+        gap : 2rem
+
+    }
+}
+
+@media screen and (max-width : 800px) {
+
+        header #navigation a{
+        margin-left: 20px;
+    }
+}
+
+@media screen and (max-width : 620px) {
+
+        header #navigation a{
+        margin-left: 10px;
+    }
+}
+
+
+
+/* ------------------------------------500PX---------------------------------------------- */
+@media screen and (max-width : 573px) {
+
+    #Adresses .flexbox .ouvert{
+        padding-bottom: 1.8rem;
+    }
+}
+
+@media screen and (max-width : 570px) {
+    /* --------------------HEADER--------------------- */
+    
+
+    /* HEADER TETE */
+    header {
+        height: 210px;
+    }
+
+    header #tete .corps img{
+        width: 300px;
+    }
+
+    header #tete .corps{
+        padding: 1rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 16px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 12px;
+        margin-top: -10px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .droite img{
+        width: 100px;
+        box-shadow: 6px 8px 70px 18px white;
+    }
+
+    header #navigation{
+        width: 90%;
+    }
+
+    header #navigation a{
+        margin-left: 10px;
+    }   
+}
+
+@media screen and (max-width : 567px) {
+
+    #Adresses .flexbox .adresse{
+        
+    }
+
+    #Adresses .flexbox .phone{
+        padding-bottom: 4rem;
+    }
+
+    #Adresses .flexbox .mail{
+        padding-bottom: 4rem;
+    }
+
+    #Adresses .flexbox .ouvert{
+        padding-bottom: 3rem;
+    }
+}
+
+@media screen and (max-width : 518px) {
+
+    #Adresses .flexbox .adresse{
+        padding-bottom: 0.5rem;
+    }
+
+}
+
+@media screen and (max-width : 517px) {
+
+    #Adresses .flexbox{
+        font-size: 12px;
+    }
+
+    #Adresses .flexbox .adresse{
+        padding-bottom: 1.5rem;
+    }
+
+    #Adresses .flexbox .phone{
+        padding-bottom: 3.5rem;
+    }
+
+    #Adresses .flexbox .mail{
+        padding-bottom: 2.5rem;
+    }
+}
+
+/* --------------------------------400PX-------------------------------------- */
+@media screen and (max-width : 476px) {
+
+    #Adresses .flexbox .phone{
+        font-size: 13px;
+    }
+}
+
+/* //ICI */
+@media screen and (max-width : 480px) {
+
+
+    /* HEADER TETE */
+
+    header #tete .haut{
+        display: flex;
+        justify-content: space-around; 
+        align-items: center;
+    }
+
+    header #tete .haut h2{
+        font-size: 17px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 20px;
+        
+    }
+    /* END */
+
+    #Adresses .flexbox .phone{
+        padding-left: 3.2rem;
+        padding-right: 3.2rem;
+    }
+
+    #Adresses .flexbox .mail{
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+    
+    #Adresses .flexbox .ouvert{
+        padding-left: 1.8rem;
+        padding-right: 1.8rem;
+        padding-bottom: 2.5rem;
+    }
+}
+
+
+@media screen and (max-width : 460px) {
+
+    #Adresses .flexbox .phone{
+        padding-left: 3.2rem;
+        padding-right: 3.2rem;
+    }
+
+    #Adresses .flexbox .mail{
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+    
+    #Adresses .flexbox .ouvert{
+        padding-left: 1.8rem;
+        padding-right: 1.8rem;
+        padding-bottom: 2.5rem;
+    }
+}
+
+@media screen and (max-width : 425px) {
+
+    #Adresses .flexbox{
+        display: flex;
+        flex-direction: column;
+        row-gap: 1rem;
+    }
+
+    #Adresses .flexbox .phone{
+        padding-bottom: 2rem;
+    }
+    
+    #Adresses .flexbox .ouvert{
+        padding-bottom: 2rem;
+    }
+}
+
+@media screen and (max-width : 463px) {
+
+    #Adresses .flexbox .phone{
+        padding-bottom: 2rem;
+    }
+    
+    #Adresses .flexbox .ouvert{
+        padding-bottom: 2rem;
+    }
+
+    header #navigation a{
+        margin-left: 5px;
+    } 
+}
+
+
+@media screen and (max-width : 402px) {
+    
+    header {
+        height: 180px;
+    }
+
+    header #tete .corps{
+        padding: 0.5rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 15px;
+        margin-left: -15px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 12px;
+        margin-top: -12px;
+        margin-left: -15px;
+    }
+
+    header #tete .corps .droite img{
+        width: 80px;
+        margin-top: 10px;
+        box-shadow: 6px 8px 70px 18px white;
+    }
+
+    /* HEADER SEARCH */
+    header .search{
+        margin-left: 74%;
+    }
+    /* END */   
+}
+/* ------------------------------------300PX------------------------------------------ */
+
+@media screen and (max-width : 384px) {
+    header {
+        height: 180px;
+    }
+}
+
+@media screen and (max-width : 381px) {
+    
+    header #navigation  {
+        font-size: 12px;
+    }
+
+
+}
+
+@media screen and (max-width : 376px) {
+    header {
+        height: 200px;
+    }
+}
+
+@media screen and (max-width : 332px) {
+
+    header {
+        height: 190px;
+    }
+
+    header #tete .haut h2{
+        font-size: 14px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 20px;
+        
+    }
+
+    header #tete .corps{
+        padding: 0.5rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 13px;
+        margin-left: -15px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 11px;
+        margin-top: -12px;
+        margin-left: -15px;
+    }
+
+    header #tete .corps .droite img{
+        width: 75px;
+        margin-top: 10px;
+        box-shadow: 6px 8px 70px 18px white;
+    }   
+}
+
+@media screen and (max-width : 300px) {
+    
+    header #tete .haut h2{
+        font-size: 13px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 17px;       
+    }
+
+     header #tete .corps .gauche h2{
+        font-size: 12px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 11px;
+        margin-top: -10px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .droite img{
+        width: 75px;
+        box-shadow: 6px 8px 70px 18px white;
+    }  
+}
+
+@media screen and (max-width : 302px) {
+    header #navigation {
+        margin-left: 1%;
+        width: 98%;
+    }
+}
+/* -------------------------------------200PX-------------------------------------------- */
+
+@media screen and (max-width : 295px) {
+    header #navigation a:hover{
+        font-size: 0.8rem;      
+    }
+}
+
+@media screen and (max-width : 277.5px) {
+    header #navigation a{
+        margin-left: 2px;       
+    }
+}
+
+@media screen and (max-width : 260px) {
+
+    header #navigation{
+        width: 100%;
+        margin-left: 0;     
+    }
+
+    header #navigation a:hover{
+        font-size: 0.7rem;      
+    }
+
+    header #navigation a{
+        margin-left: 0.5px;       
+    }
+}
+
+/* ------------------------ */
+@media screen and (max-width : 260px) {
+
+    header #navigation a:hover{
+        font-size: 0.7rem;      
+    }
+
+    header #navigation a{
+        font-size: 11px;       
+    }
+}
+
+@media screen and (max-width : 230px) {
+
+    header #navigation a:hover{
+        font-size: 0.6rem;      
+    }
+
+    header #navigation a{
+        font-size: 10.5px; 
+        margin-left: 0.2px;      
+    }
+}
+/* ---------------------- */
+
+@media screen and (max-width : 276px) {
+
+    header {
+        height: 180px;
+    }
+
+    /* HEADER TETE */
+    header #tete .haut{
+        display: flex;
+        justify-content: space-around; 
+        align-items: center;
+    }
+
+    header #tete .haut h2{
+        font-size: 14px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 15px;
+        height: 25px;
+        
+    }
+    /* END */
+
+    /* HEADER CORPS */
+    header #tete .corps{
+        padding: 0.5rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 12px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 11px;
+        margin-top: -10px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .droite img{
+        width: 75px;
+        box-shadow: 6px 8px 70px 18px white;
+    }
+
+    /* END */  
+}
+
+    /* PARTIE DU BAS */
+@media screen and (max-width : 276px) {
+    
+    /* DOM */
+    #dom .domaine{
+    padding: 0.5rem;
+    }
+
+    #dom .domaine h3{
+        font-size: 14px;
+    }
+
+    #dom .domaine ol li{
+        font-size: 13px;
+    }
+    /* ----END---- */
+
+    /* FOOTER */
+
+    #Adresses h3{
+        font-size: 15px;
+    }
+
+    #Adresses .flexbox{
+        display: flex;
+        flex-direction: column;
+        row-gap: 1rem;
+        font-size: 13px;
+    }
+
+    #Adresses .flexbox .phone{
+        padding-bottom: 4rem;
+        padding-left: 3.5rem;
+        padding-right: 3.5rem;
+        padding-bottom: 2rem;
+    }
+
+    #Adresses .flexbox .mail{
+        padding-bottom: 3rem;
+    }
+
+    #Adresses .flexbox .ouvert{
+        padding-bottom: 3rem;
+        padding-left: 1.7rem;
+        padding-right: 1.7rem;
+    }
+}
+
+@media screen and (max-width : 274px) {
+    
+    header {
+        height: 180px;
+    }
+
+    header #tete .haut h2{
+        font-size: 12px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 14px;
+        height: 23px;
+        
+    }
+    /* END */
+
+    /* HEADER CORPS */
+    header #tete .corps{
+        padding: 0.5rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 10px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 10px;
+        margin-top: -10px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .droite img{
+        width: 70px;
+        margin-bottom: 12px;
+        box-shadow: 6px 8px 70px 18px white;
+    }
+
+    /* END */
+}
+
+@media screen and (max-width : 238px) {
+    
+    header {
+        height: 170px;
+    }
+
+    header #tete .haut h2{
+        font-size: 10px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 14px;
+        height: 21px;
+        
+    }
+    /* END */
+
+    /* HEADER CORPS */
+    header #tete .corps{
+        padding: 0.5rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 10px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 9px;
+        margin-top: -10px;
+        margin-left: -10px;
+    }
+
+}
+
+@media screen and (max-width : 220px) {
+    
+    header {
+        height: 175px;
+    }
+
+    header #tete .haut h2{
+        font-size: 9px;
+        align-items: center;
+    }
+
+    header #tete .haut .en-tete img{
+        width: 12px;
+        height: 19px;        
+    }
+    /* END */
+
+    /* HEADER CORPS */
+    header #tete .corps{
+        padding: 0.5rem;
+        
+    }
+
+    header #tete .corps .gauche{
+        width: 50%;       
+    }
+
+    header #tete .corps .gauche h2{
+        font-size: 9px;
+        margin-left: -10px;
+    }
+
+    header #tete .corps .gauche p{
+        font-size: 8px;
+        margin-top: -10px;
+        margin-left: -10px;
+    }
+
+    #Adresses .flexbox .mail{
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+}
+/* ------END------- */
+
+
+
+

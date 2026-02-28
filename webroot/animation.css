@@ -1,0 +1,23 @@
+
+main{
+    animation-delay: 1s;
+    animation: identifier1 2s linear;
+}
+
+header{
+    animation: identifier2 3s;
+}
+
+@keyframes identifier1 {
+
+    from{
+        transform: translateY(100px);
+    }  
+}
+
+@keyframes identifier2 {
+
+    from{
+        transform: translateY(-50px);
+    }  
+}
